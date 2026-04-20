@@ -1,10 +1,10 @@
-(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin===`use-credentials`?t.credentials=`include`:e.crossOrigin===`anonymous`?t.credentials=`omit`:t.credentials=`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=[`Nguyễn Văn Cương`,`Nguyễn Văn Minh`,`Châu Thành Đạt`,`Nguyễn Minh Hiếu`],t=[{id:`cover`,label:`Trang bìa`},{id:`phan-1`,label:`Khái quát CMCN`},{id:`phan-2`,label:`Lịch sử CMCN`},{id:`phan-3`,label:`Mô hình CNH`},{id:`phan-4`,label:`CNH, HĐH ở VN`},{id:`phan-5`,label:`Tiến trình & Thành tựu`},{id:`phan-6`,label:`Thách thức`},{id:`phan-7`,label:`Video Tổng Kết`}],n=[{id:`cmcn1`,label:`Lần thứ 1`,items:[{year:`Thế kỷ XVIII – giữa thế kỷ XIX`,title:`Bắt đầu tại Anh`,body:`Khởi đầu từ ngành dệt, chuyển đổi từ lao động thủ công sang sử dụng máy móc.`},{year:`Động lực chính`,title:`Năng lượng nước và hơi nước`,body:`Đánh dấu bước ngoặt lớn trong sản xuất cơ khí, thay thế sức người và súc vật.`}]},{id:`cmcn2`,label:`Lần thứ 2`,items:[{year:`Cuối thế kỷ XIX – đầu thế kỷ XX`,title:`Kỷ nguyên điện và cơ khí`,body:`Ứng dụng năng lượng điện vào sản xuất, thay đổi quy mô và tốc độ.`},{year:`Đặc trưng`,title:`Tự động hóa cục bộ`,body:`Hình thành dây chuyền lắp ráp hàng loạt, tiêu biểu như dây chuyền ô tô Henry Ford.`}]},{id:`cmcn3`,label:`Lần thứ 3`,items:[{year:`Từ 1960 – cuối thế kỷ XX`,title:`Kỷ nguyên CNTT`,body:`Sự ra đời của máy tính, vi mạch và internet đưa nhân loại vào kỷ nguyên thông tin.`},{year:`Đặc trưng`,title:`Tự động hóa sản xuất`,body:`Sử dụng robot công nghiệp và hệ thống điều khiển tĩnh, giảm can thiệp của con người.`}]},{id:`cmcn4`,label:`CMCN 4.0`,ledger:[{num:`AI`,label:`Trí tuệ nhân tạo (Artificial Intelligence)`},{num:`Big Data`,label:`Dữ liệu lớn và Internet vạn vật (IoT)`},{num:`In 3D`,label:`Công nghệ in 3D, kết nối thông minh toàn cầu.`}]}],r=[{num:`1`,title:`Mô hình cổ điển`,body:`Gắn với CMCN lần 1. Bắt đầu từ công nghiệp nhẹ, ít vốn, lợi nhuận cao (60-80 năm).`},{num:`2`,title:`Mô hình Liên Xô`,body:`Ưu tiên công nghiệp nặng, phát triển nhanh cơ sở vật chất kỹ thuật.`},{num:`3`,title:`Nhật Bản & NICs`,body:`Bắt đầu từ công nghiệp nhẹ hướng tới xuất khẩu, tối ưu lợi thế so sánh.`}],i=[{title:`Tạo điều kiện chuyển đổi`,body:`Chuẩn bị toàn diện về kinh tế, xã hội, công nghệ.`},{title:`Đổi mới phương thức`,body:`Chuyển từ nền sản xuất thủ công sang nền sản xuất cơ khí, hiện đại.`},{title:`Ứng dụng KHCN`,body:`Ứng dụng rộng rãi khoa học và công nghệ hiện đại vào hoạt động kinh tế.`},{title:`Chuyển dịch cơ cấu`,body:`Chuyển dịch cơ cấu kinh tế theo hướng hợp lý, hiện đại, hiệu quả cao.`},{title:`Hoàn thiện QHSX`,body:`Hoàn thiện quan hệ sản xuất phù hợp với trình độ phát triển mới.`},{title:`Thích ứng thẻ 4.0`,body:`Sẵn sàng năng lực tham gia và thích ứng với Cách mạng công nghiệp 4.0.`}],a=[{id:`p1`,label:`Trước Đổi Mới`,items:[{year:`1954–1975`,title:`Thời kỳ chia cắt`,body:`Miền Bắc tiến hành cải tạo XHCN, ưu tiên công nghiệp nặng mẫu Liên Xô. Chiến tranh cản trở phát triển.`},{year:`1975–1985`,title:`Kế hoạch hóa tập trung`,body:`Công nghiệp hóa ưu tiên công nghiệp nặng. Tuy nhiên, nền kinh tế lâm vào khủng hoảng nghiêm trọng.`}]},{id:`p2`,label:`Đổi Mới 1986`,items:[{year:`1986`,title:`Đại hội VI`,body:`Khởi xướng đường lối Đổi Mới, chuyển sang kinh tế thị trường định hướng XHCN.`},{year:`1988`,title:`Luật Đầu tư nước ngoài`,body:`Mở cửa cho dòng vốn quốc tế FDI, bước đột phá thể chế then chốt.`}]},{id:`p3`,label:`1996–2020`,items:[{year:`1996`,title:`Đại hội VIII`,body:`Đặt mục tiêu CNH gắn với HĐH và phát triển kinh tế tri thức.`},{year:`2007`,title:`Gia nhập WTO`,body:`Hội nhập kinh tế quốc tế sâu rộng, nâng cấp năng lực cạnh tranh.`}]},{id:`p4`,label:`Tầm nhìn 2045`,ledger:[{num:`2025`,label:`Nước đang phát triển có công nghiệp theo hướng hiện đại, vượt thu nhập trung bình thấp`},{num:`2030`,label:`Nước công nghiệp hiện đại, thuộc nhóm thu nhập trung bình cao`},{num:`2045`,label:`Nước phát triển, thu nhập cao theo định hướng XHCN`}]}],o=[{num:`Top 20`,unit:`Thương mại`,desc:`Việt Nam nằm trong top 20 nền kinh tế XNK lớn nhất thế giới`},{num:`$430+`,unit:`Tỷ USD`,desc:`Kim ngạch xuất khẩu hàng hóa năm 2023`},{num:`400+`,unit:`Khu công nghiệp`,desc:`Thu hút mạnh mẽ đầu tư FDI`}],s=[{label:`Công nghiệp & XD`,val:`38.3%`,pct:70},{label:`Dịch vụ`,val:`44.0%`,pct:80},{label:`Nông lâm ngư`,val:`11.9%`,pct:19},{label:`Thuế & trợ cấp`,val:`5.8%`,pct:10}],c=[{title:`Nguy cơ bẫy thu nhập trung bình`,body:`Cạn kiệt lợi thế truyền thống, năng lực đổi mới sáng tạo chưa đủ vươn lên.`},{title:`Năng lực KH–CN hạn chế`,body:`Phần lớn công nghệ cao phải nhập khẩu. Tỷ lệ chi cho R&D còn thấp.`},{title:`Phát triển chưa bền vững`,body:`Khoảng cách các vùng miền lớn. Tăng trưởng chủ yếu theo chiều rộng.`},{title:`Áp lực cạnh tranh quốc tế`,body:`Sức ép từ các tập đoàn đa quốc gia với tài chính và công nghệ vượt trội.`}];function l(){return`<div class="vn-triple"><span></span><i>✦</i><span></span></div>`}function u(e,t,n,r,i,a=``){return`
+(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),e.crossOrigin===`use-credentials`?t.credentials=`include`:e.crossOrigin===`anonymous`?t.credentials=`omit`:t.credentials=`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=[`Nguyễn Văn Cương`,`Nguyễn Văn Minh`,`Châu Thành Đạt`,`Nguyễn Minh Hiếu`],t=[{id:`cover`,label:`Trang bìa`},{id:`phan-1`,label:`Khái quát CMCN`},{id:`phan-2`,label:`Lịch sử CMCN`},{id:`phan-3`,label:`Mô hình CNH`},{id:`phan-4`,label:`CNH, HĐH ở VN`},{id:`phan-5`,label:`Tiến trình & Thành tựu`},{id:`phan-6`,label:`Thách thức`},{id:`phan-7`,label:`Video Tổng Kết`}],n=[{id:`cmcn1`,label:`Lần thứ 1`,items:[{year:`Thế kỷ XVIII – giữa thế kỷ XIX`,title:`Bắt đầu tại Anh`,body:`Khởi đầu từ ngành dệt, chuyển đổi từ lao động thủ công sang sử dụng máy móc.`},{year:`Động lực chính`,title:`Năng lượng nước và hơi nước`,body:`Đánh dấu bước ngoặt lớn trong sản xuất cơ khí, thay thế sức người và súc vật.`}]},{id:`cmcn2`,label:`Lần thứ 2`,items:[{year:`Cuối thế kỷ XIX – đầu thế kỷ XX`,title:`Kỷ nguyên điện và cơ khí`,body:`Ứng dụng năng lượng điện vào sản xuất, thay đổi quy mô và tốc độ.`},{year:`Đặc trưng`,title:`Tự động hóa cục bộ`,body:`Hình thành dây chuyền lắp ráp hàng loạt, tiêu biểu như dây chuyền ô tô Henry Ford.`}]},{id:`cmcn3`,label:`Lần thứ 3`,items:[{year:`Từ 1960 – cuối thế kỷ XX`,title:`Kỷ nguyên CNTT`,body:`Sự ra đời của máy tính, vi mạch và internet đưa nhân loại vào kỷ nguyên thông tin.`},{year:`Đặc trưng`,title:`Tự động hóa sản xuất`,body:`Sử dụng robot công nghiệp và hệ thống điều khiển tĩnh, giảm can thiệp của con người.`}]},{id:`cmcn4`,label:`CMCN 4.0`,ledger:[{num:`AI`,label:`Trí tuệ nhân tạo (Artificial Intelligence)`},{num:`Big Data`,label:`Dữ liệu lớn và Internet vạn vật (IoT)`},{num:`In 3D`,label:`Công nghệ in 3D, kết nối thông minh toàn cầu.`}]}],r=[{num:`1`,title:`Mô hình cổ điển`,body:`Gắn với CMCN lần 1. Bắt đầu từ công nghiệp nhẹ, ít vốn, lợi nhuận cao (60-80 năm).`},{num:`2`,title:`Mô hình Liên Xô`,body:`Ưu tiên công nghiệp nặng, phát triển nhanh cơ sở vật chất kỹ thuật.`},{num:`3`,title:`Nhật Bản & NICs`,body:`Bắt đầu từ công nghiệp nhẹ hướng tới xuất khẩu, tối ưu lợi thế so sánh.`}],i=[{title:`Tạo điều kiện chuyển đổi`,body:`Chuẩn bị toàn diện về kinh tế, xã hội, công nghệ.`},{title:`Đổi mới phương thức`,body:`Chuyển từ nền sản xuất thủ công sang nền sản xuất cơ khí, hiện đại.`},{title:`Ứng dụng KHCN`,body:`Ứng dụng rộng rãi khoa học và công nghệ hiện đại vào hoạt động kinh tế.`},{title:`Chuyển dịch cơ cấu`,body:`Chuyển dịch cơ cấu kinh tế theo hướng hợp lý, hiện đại, hiệu quả cao.`},{title:`Hoàn thiện QHSX`,body:`Hoàn thiện quan hệ sản xuất phù hợp với trình độ phát triển mới.`},{title:`Thích ứng thẻ 4.0`,body:`Sẵn sàng năng lực tham gia và thích ứng với Cách mạng công nghiệp 4.0.`}],a=`/MLN122/`,o=[{id:`p1`,label:`Trước Đổi Mới`,items:[{year:`1954–1975`,title:`Thời kỳ chia cắt`,body:`Miền Bắc tiến hành cải tạo XHCN, ưu tiên công nghiệp nặng mẫu Liên Xô. Chiến tranh cản trở phát triển.`},{year:`1975–1985`,title:`Kế hoạch hóa tập trung`,body:`Công nghiệp hóa ưu tiên công nghiệp nặng. Tuy nhiên, nền kinh tế lâm vào khủng hoảng nghiêm trọng.`}]},{id:`p2`,label:`Đổi Mới 1986`,items:[{year:`1986`,title:`Đại hội VI`,body:`Khởi xướng đường lối Đổi Mới, chuyển sang kinh tế thị trường định hướng XHCN.`},{year:`1988`,title:`Luật Đầu tư nước ngoài`,body:`Mở cửa cho dòng vốn quốc tế FDI, bước đột phá thể chế then chốt.`}]},{id:`p3`,label:`1996–2020`,items:[{year:`1996`,title:`Đại hội VIII`,body:`Đặt mục tiêu CNH gắn với HĐH và phát triển kinh tế tri thức.`},{year:`2007`,title:`Gia nhập WTO`,body:`Hội nhập kinh tế quốc tế sâu rộng, nâng cấp năng lực cạnh tranh.`}]},{id:`p4`,label:`Tầm nhìn 2045`,ledger:[{num:`2025`,label:`Nước đang phát triển có công nghiệp theo hướng hiện đại, vượt thu nhập trung bình thấp`},{num:`2030`,label:`Nước công nghiệp hiện đại, thuộc nhóm thu nhập trung bình cao`},{num:`2045`,label:`Nước phát triển, thu nhập cao theo định hướng XHCN`}]}],s=[{num:`Top 20`,unit:`Thương mại`,desc:`Việt Nam nằm trong top 20 nền kinh tế XNK lớn nhất thế giới`},{num:`$430+`,unit:`Tỷ USD`,desc:`Kim ngạch xuất khẩu hàng hóa năm 2023`},{num:`400+`,unit:`Khu công nghiệp`,desc:`Thu hút mạnh mẽ đầu tư FDI`}],c=[{label:`Công nghiệp & XD`,val:`38.3%`,pct:70},{label:`Dịch vụ`,val:`44.0%`,pct:80},{label:`Nông lâm ngư`,val:`11.9%`,pct:19},{label:`Thuế & trợ cấp`,val:`5.8%`,pct:10}],l=[{title:`Nguy cơ bẫy thu nhập trung bình`,body:`Cạn kiệt lợi thế truyền thống, năng lực đổi mới sáng tạo chưa đủ vươn lên.`},{title:`Năng lực KH–CN hạn chế`,body:`Phần lớn công nghệ cao phải nhập khẩu. Tỷ lệ chi cho R&D còn thấp.`},{title:`Phát triển chưa bền vững`,body:`Khoảng cách các vùng miền lớn. Tăng trưởng chủ yếu theo chiều rộng.`},{title:`Áp lực cạnh tranh quốc tế`,body:`Sức ép từ các tập đoàn đa quốc gia với tài chính và công nghệ vượt trội.`}];function u(){return`<div class="vn-triple"><span></span><i>✦</i><span></span></div>`}function d(e,t,n,r,i,a=``){return`
   <figure class="vn-figure ${a}">
     <div class="vn-figure-inner">
       <img src="${e}" alt="${n}" loading="lazy" onerror="this.onerror=null; this.src='${t}';" />
     </div>
     <figcaption><strong>Hình ${r}</strong>${i}</figcaption>
-  </figure>`}function d(d){d.innerHTML=`
+  </figure>`}function f(f){f.innerHTML=`
   <div id="reading-progress"></div>
 
   <!-- FLOATING NAV -->
@@ -28,7 +28,7 @@
       <div class="vn-ornament">❧ ✦ ❧</div>
       <div class="vn-cover-klass">Seminar Kinh Tế Chính Trị</div>
       <h1>Công nghiệp hóa,<br><em>Hiện đại hóa</em><br>ở Việt Nam</h1>
-      ${l()}
+      ${u()}
       <p class="vn-cover-sub">
         Bài học cung cấp hệ thống tri thức về công nghiệp hóa, hiện đại hóa ở Việt Nam trong bối cảnh thích ứng với Cách mạng công nghiệp lần thứ tư (CMCN 4.0).
       </p>
@@ -45,7 +45,7 @@
     </div>
 
     <div style="max-width:760px;margin:2rem auto 0;padding:0 3rem;">
-      ${u(`/images/cover.png`,`/images/cover.png`,`Cách mạng công nghiệp 4.0`,1,`Sản xuất thông minh trong bối cảnh công nghiệp hóa hiện đại`,`vn-figure-wide reveal`)}
+      ${d(`${a}images/cover.png`,`${a}images/cover.png`,`Cách mạng công nghiệp 4.0`,1,`Sản xuất thông minh trong bối cảnh công nghiệp hóa hiện đại`,`vn-figure-wide reveal`)}
     </div>
   </section>
 
@@ -60,7 +60,7 @@
       </div>
 
       <div class="vn-clearfix">
-        ${u(`/images/part1.png`,`/images/part1.png`,`Máy dệt chạy bằng hơi nước`,2,`Từ lao động thủ công sang nền cơ khí chế tạo bằng năng lượng cơ bản.`,`vn-figure-right reveal`)}
+        ${d(`${a}images/part1.png`,`${a}images/part1.png`,`Máy dệt chạy bằng hơi nước`,2,`Từ lao động thủ công sang nền cơ khí chế tạo bằng năng lượng cơ bản.`,`vn-figure-right reveal`)}
         <p class="vn-prose vn-drop-cap reveal">
           Cách mạng công nghiệp là những bước phát triển <strong>nhảy vọt về chất</strong> của tư liệu lao động, dựa trên tiến bộ của nhân loại.
           Nó tạo ra sự thay đổi căn bản về phân công lao động xã hội, gia tăng mạnh mẽ năng suất lao động và ứng dụng rộng rãi công nghệ mới vào đời sống.
@@ -84,7 +84,7 @@
           <p>Ứng dụng công nghệ hiện đại trong quản lý, hình thành chính phủ điện tử.</p>
         </div>
       </div>
-      ${l()}
+      ${u()}
     </section>
 
     <!-- ══ PHẦN 2: CÁC CUỘC CMCN ══ -->
@@ -96,7 +96,7 @@
       </div>
 
       <div style="max-width:760px;margin:2rem auto 2.5rem;padding:0 3rem;">
-        ${u(`/images/part2.png`,`/images/part2.png`,`Dây chuyền sản xuất ô tô Ford`,3,`Dây chuyền lắp ráp ô tô tự động hóa cục bộ đánh dấu cuộc Cách mạng công nghiệp lần thứ hai.`,`vn-figure-wide reveal`)}
+        ${d(`${a}images/part2.png`,`${a}images/part2.png`,`Dây chuyền sản xuất ô tô Ford`,3,`Dây chuyền lắp ráp ô tô tự động hóa cục bộ đánh dấu cuộc Cách mạng công nghiệp lần thứ hai.`,`vn-figure-wide reveal`)}
       </div>
 
       <div class="vn-tab-nav reveal" id="tab-nav-1">
@@ -124,7 +124,7 @@
             </div>
           `}
         </div>`).join(``)}
-      ${l()}
+      ${u()}
     </section>
 
     <!-- ══ PHẦN 3: MÔ HÌNH CNH ══ -->
@@ -140,7 +140,7 @@
       </div>
 
       <div class="vn-clearfix">
-        ${u(`/images/part3.png`,`/images/part3.png`,`Công nghiệp luyện kim`,4,`Các mô hình tập trung phát triển công nghiệp nặng (Ví dụ: Liên Xô cũ) để xây dựng hệ thống cơ sở vật chất khổng lồ.`,`vn-figure-right reveal`)}
+        ${d(`${a}images/part3.png`,`${a}images/part3.png`,`Công nghiệp luyện kim`,4,`Các mô hình tập trung phát triển công nghiệp nặng (Ví dụ: Liên Xô cũ) để xây dựng hệ thống cơ sở vật chất khổng lồ.`,`vn-figure-right reveal`)}
         <h3 style="text-align:center; font-family:'Cormorant Garamond', serif; font-size: 1.6rem; margin: 2rem 0 1.5rem;">Các mô hình trên thế giới</h3>
         <p class="vn-prose reveal">Lịch sử tiến trình công nghiệp hoá của nhân loại ghi nhận ba mô hình phổ biến có mức độ lan toả sâu rộng trên nhiều quốc gia, với các phương thức tổ chức và đầu tư khác biệt.</p>
       </div>
@@ -154,7 +154,7 @@
             </div>
           </div>`).join(``)}
       </div>
-      ${l()}
+      ${u()}
     </section>
 
     <!-- ══ PHẦN 4: CNH Ở VIỆT NAM ══ -->
@@ -166,7 +166,7 @@
       </div>
 
       <div class="vn-clearfix">
-        ${u(`/images/part4.png`,`/images/part4.png`,`Khu công nghiệp Việt Nam`,5,`Hệ thống sản xuất phức hợp hiện đại đang dần thay thế nền sản xuất manh mún.`,`vn-figure-right reveal`)}
+        ${d(`${a}images/part4.png`,`${a}images/part4.png`,`Khu công nghiệp Việt Nam`,5,`Hệ thống sản xuất phức hợp hiện đại đang dần thay thế nền sản xuất manh mún.`,`vn-figure-right reveal`)}
         <h3 style="font-family:'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--crimson);">1. Tính tất yếu</h3>
         <p class="vn-prose reveal">Từ một nước định hướng công nghiệp, quá trình tiến tới cơ khí hóa mạnh mẽ, tối đa hóa tiềm năng về con người và địa lý đã và đang tạo thành bước chuyển dịch mang tính thế kỷ.</p>
       </div>
@@ -201,7 +201,7 @@
           </li>`).join(``)}
       </ul>
 
-      ${l()}
+      ${u()}
     </section>
 
     <!-- ══ PHẦN 5: TIẾN TRÌNH & THÀNH TỰU ══ -->
@@ -213,15 +213,15 @@
       </div>
 
       <div style="max-width:760px;margin:2rem auto 2.5rem;padding:0 3rem;">
-        ${u(`https://images.unsplash.com/photo-1629813296229-4b68bbbc5122?auto=format&fit=crop&q=80&w=800`,`https://picsum.photos/seed/highwayvn/800/500`,`Cao tốc Việt Nam`,6,`Hạ tầng giao thông chiến lược – tiền đề và kết quả trực tiếp của CNH–HĐH 40 năm Đổi mới.`,`vn-figure-wide reveal`)}
+        ${d(`https://images.unsplash.com/photo-1629813296229-4b68bbbc5122?auto=format&fit=crop&q=80&w=800`,`https://picsum.photos/seed/highwayvn/800/500`,`Cao tốc Việt Nam`,6,`Hạ tầng giao thông chiến lược – tiền đề và kết quả trực tiếp của CNH–HĐH 40 năm Đổi mới.`,`vn-figure-wide reveal`)}
       </div>
 
       <!-- TIMELINE TABS -->
       <div class="vn-tab-nav reveal" id="tab-nav-2" style="margin-bottom: 2rem;">
-        ${a.map((e,t)=>`<button class="vn-tab-btn-2${t===1?` active`:``}" data-tab="${e.id}">${e.label}</button>`).join(``)}
+        ${o.map((e,t)=>`<button class="vn-tab-btn-2${t===1?` active`:``}" data-tab="${e.id}">${e.label}</button>`).join(``)}
       </div>
 
-      ${a.map((e,t)=>`
+      ${o.map((e,t)=>`
         <div class="vn-tab-panel-2${t===1?` active`:``}" id="panel-vn-${e.id}">
           ${e.items?`
             <div class="vn-timeline">
@@ -244,7 +244,7 @@
         </div>`).join(``)}
 
       <div class="vn-stat-row reveal" style="margin-top: 4rem;">
-        ${o.map(e=>`
+        ${s.map(e=>`
           <div class="vn-stat-card">
             <div class="vn-stat-num">${e.num}</div>
             <span class="vn-stat-unit">${e.unit}</span>
@@ -255,7 +255,7 @@
       <!-- BAR CHART -->
       <div class="vn-chart reveal">
         <div class="vn-chart-title">Cơ cấu GDP Việt Nam (2023)</div>
-        ${s.map(e=>`
+        ${c.map(e=>`
           <div class="vn-bar-row">
             <div class="vn-bar-label">${e.label}</div>
             <div class="vn-bar-track">
@@ -265,7 +265,7 @@
           </div>`).join(``)}
       </div>
 
-      ${l()}
+      ${u()}
     </section>
 
     <!-- ══ PHẦN 6: THÁCH THỨC ══ -->
@@ -277,18 +277,18 @@
       </div>
 
       <div class="vn-clearfix">
-        ${u(`https://images.unsplash.com/photo-1559592413-7cea4ee8fbf4?auto=format&fit=crop&q=80&w=800`,`https://picsum.photos/seed/hcm/800/500`,`TP Hồ Chí Minh`,7,`Sự phát triển đô thị phi mã luôn đặt ra sức ép lớn về môi trường học và kinh tế tuần hoàn.`,`vn-figure-right reveal`)}
+        ${d(`https://images.unsplash.com/photo-1559592413-7cea4ee8fbf4?auto=format&fit=crop&q=80&w=800`,`https://picsum.photos/seed/hcm/800/500`,`TP Hồ Chí Minh`,7,`Sự phát triển đô thị phi mã luôn đặt ra sức ép lớn về môi trường học và kinh tế tuần hoàn.`,`vn-figure-right reveal`)}
         <p class="vn-prose reveal">Trong sự nghiệp Công nghiệp hóa sâu rộng, để tránh xa được bẫy thu nhập trung bình như một số quốc gia mới nổi, đòi hỏi chúng ta phải có những tầm nhìn vượt khó vô cùng lớn.</p>
       </div>
 
       <ul class="vn-challenge-list" style="margin-top: 1rem;">
-        ${c.map(e=>`
+        ${l.map(e=>`
           <li class="vn-challenge-item">
             <span class="vn-challenge-num">!</span>
             <div><h4 style="color: var(--crimson)">${e.title}</h4><p>${e.body}</p></div>
           </li>`).join(``)}
       </ul>
-      ${l()}
+      ${u()}
     </section>
 
     <!-- ══ PHẦN 7: VIDEO TỔNG KẾT ══ -->
@@ -314,7 +314,7 @@
           
           <!-- GẮN VIDEO Ở ĐÂY: Trỏ đường dẫn tới file video trong folder public/images -->
           <video controls preload="metadata">
-            <source src="/video.mp4" type="video/mp4" />
+            <source src="${a}video.mp4" type="video/mp4" />
             Trình duyệt của bạn không hỗ trợ thẻ video.
           </video>
         </div>
@@ -337,4 +337,4 @@
 
   </div><!-- /vn-content -->
   <div class="vn-bottom-rule"></div>
-  `}function f(){let e=document.getElementById(`reading-progress`),n=document.getElementById(`back-top`),r=document.getElementById(`float-nav`).querySelectorAll(`.fn-dot`);window.addEventListener(`scroll`,()=>{let i=window.scrollY,a=document.documentElement.scrollHeight-window.innerHeight;e.style.width=`${i/a*100}%`,n.classList.toggle(`show`,i>400);let o=0;t.forEach((e,t)=>{let n=document.getElementById(e.id);n&&i>=n.offsetTop-120&&(o=t)}),r.forEach((e,t)=>e.classList.toggle(`active`,t===o))},{passive:!0}),n.addEventListener(`click`,()=>window.scrollTo({top:0,behavior:`smooth`})),r.forEach(e=>{e.addEventListener(`click`,()=>{let t=document.getElementById(e.dataset.target);t&&t.scrollIntoView({behavior:`smooth`})})}),document.getElementById(`tab-nav-1`)?.addEventListener(`click`,e=>{let t=e.target.closest(`.vn-tab-btn-1`);t&&(document.querySelectorAll(`.vn-tab-btn-1`).forEach(e=>e.classList.remove(`active`)),document.querySelectorAll(`.vn-tab-panel-1`).forEach(e=>e.classList.remove(`active`)),t.classList.add(`active`),document.getElementById(`panel-${t.dataset.tab}`)?.classList.add(`active`))}),document.getElementById(`tab-nav-2`)?.addEventListener(`click`,e=>{let t=e.target.closest(`.vn-tab-btn-2`);t&&(document.querySelectorAll(`.vn-tab-btn-2`).forEach(e=>e.classList.remove(`active`)),document.querySelectorAll(`.vn-tab-panel-2`).forEach(e=>e.classList.remove(`active`)),t.classList.add(`active`),document.getElementById(`panel-vn-${t.dataset.tab}`)?.classList.add(`active`))});let i=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add(`vis`),i.unobserve(e.target))})},{threshold:.1});document.querySelectorAll(`.reveal, .vn-tl-item, .vn-pillar-item, .vn-challenge-item, .vn-def-card, .vn-stat-card`).forEach(e=>i.observe(e));let a=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.querySelectorAll(`.vn-bar-fill`).forEach(e=>{e.style.width=`${e.dataset.pct??`0`}%`}),a.unobserve(e.target))})},{threshold:.3});document.querySelectorAll(`.vn-chart`).forEach(e=>a.observe(e))}d(document.getElementById(`app`)),f();
+  `}function p(){let e=document.getElementById(`reading-progress`),n=document.getElementById(`back-top`),r=document.getElementById(`float-nav`).querySelectorAll(`.fn-dot`);window.addEventListener(`scroll`,()=>{let i=window.scrollY,a=document.documentElement.scrollHeight-window.innerHeight;e.style.width=`${i/a*100}%`,n.classList.toggle(`show`,i>400);let o=0;t.forEach((e,t)=>{let n=document.getElementById(e.id);n&&i>=n.offsetTop-120&&(o=t)}),r.forEach((e,t)=>e.classList.toggle(`active`,t===o))},{passive:!0}),n.addEventListener(`click`,()=>window.scrollTo({top:0,behavior:`smooth`})),r.forEach(e=>{e.addEventListener(`click`,()=>{let t=document.getElementById(e.dataset.target);t&&t.scrollIntoView({behavior:`smooth`})})}),document.getElementById(`tab-nav-1`)?.addEventListener(`click`,e=>{let t=e.target.closest(`.vn-tab-btn-1`);t&&(document.querySelectorAll(`.vn-tab-btn-1`).forEach(e=>e.classList.remove(`active`)),document.querySelectorAll(`.vn-tab-panel-1`).forEach(e=>e.classList.remove(`active`)),t.classList.add(`active`),document.getElementById(`panel-${t.dataset.tab}`)?.classList.add(`active`))}),document.getElementById(`tab-nav-2`)?.addEventListener(`click`,e=>{let t=e.target.closest(`.vn-tab-btn-2`);t&&(document.querySelectorAll(`.vn-tab-btn-2`).forEach(e=>e.classList.remove(`active`)),document.querySelectorAll(`.vn-tab-panel-2`).forEach(e=>e.classList.remove(`active`)),t.classList.add(`active`),document.getElementById(`panel-vn-${t.dataset.tab}`)?.classList.add(`active`))});let i=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add(`vis`),i.unobserve(e.target))})},{threshold:.1});document.querySelectorAll(`.reveal, .vn-tl-item, .vn-pillar-item, .vn-challenge-item, .vn-def-card, .vn-stat-card`).forEach(e=>i.observe(e));let a=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.querySelectorAll(`.vn-bar-fill`).forEach(e=>{e.style.width=`${e.dataset.pct??`0`}%`}),a.unobserve(e.target))})},{threshold:.3});document.querySelectorAll(`.vn-chart`).forEach(e=>a.observe(e))}f(document.getElementById(`app`)),p();
